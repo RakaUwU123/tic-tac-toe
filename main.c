@@ -301,6 +301,26 @@ else if (c3 == 'X' && c7 == 'X' && c5 == ' ') {
 else if (c5 == 'X' && c7 == 'X' && c3 == ' ') {
     B = 3;
 }
+//centre le premier
+else if (c5 == ' ' ){
+    B=5;
+}
+//les coins apres le centre
+
+else if( c1 == ' '){
+        B=1;
+ }
+else if(c3 ==' '){
+        B =3;
+}
+else if(c7 == ' '){
+        B = 7;
+}
+else if(c9 == ' '){
+        B = 9;
+}
+
+
 
 else {
     B = rand() % 9 + 1;
@@ -390,7 +410,8 @@ switch (B) {
         break;
 
        }
-    } 
+    }
+  //pour detecter un gagnant   
 if (
     (c1 == c2 && c2 == c3 && c1 != ' ') ||   // ligne 1
     (c4 == c5 && c5 == c6 && c4 != ' ') ||   // ligne 2
@@ -407,6 +428,7 @@ if (
     printf("game finished  \n");
     break;
 }
+//evidant mdr
     else if (i==9){
         printf("this is a draw\n");
         break;
